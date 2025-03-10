@@ -13,4 +13,4 @@ This is supposed to be tech-debt and post game polish
 
 ### Non-Player Facing Changes
 - More of the level was separated into prefabs [#43](https://github.com/PiersSK/From-Above/pull/43)
- 
+- Static color class for curation of singular color palette [#46](https://github.com/PiersSK/From-Above/pull/46)
